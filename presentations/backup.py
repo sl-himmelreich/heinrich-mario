@@ -1,7 +1,7 @@
 """Weekly backup of this branch for handover to another agent.
 
 Builds "<session name>_<YYYY-MM-DD>.zip" (Moscow date). The session name is the
-conversation title shown in the Claude app (e.g. "ГЕНРИХ презентации"), passed as the
+conversation title shown in the Claude app (e.g. "HENRY Presentation"), passed as the
 first argument — never the git branch name. The archive holds:
   - every text file of the project folder (README, scripts);
   - MANIFEST.txt: every file in the branch with size, SHA-256 and a GitHub link at the current commit;
